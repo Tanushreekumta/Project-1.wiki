@@ -1,1 +1,3 @@
-* **### AUTOMATIC DISPENCING MACHINE**
+# The ways to reduce carbon footprint
+
+We can reduce carbon avoiding traffic.Being stuck in traffic wastes gas and unneccessarily creates CO2. Use traffic websites and apps and go a different way or wait.Increase use of video-conferencing tools like Skype for meeting, which lessens the travel.Add solar panels to the roof of your home. By buying used products and reselling or recyling items you no longer use, you dramatically reduce your carbon footprint from the “provision of goods.”
